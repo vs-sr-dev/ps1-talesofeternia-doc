@@ -1,0 +1,14 @@
+# archive  members  containers   blocks       packed        unpacked  ratio  bad
+M.D           903        1806    14200    178601827       404217476  2.26x    5   (79s)
+B.D          1285        1285     6757     24602477        78954782  3.21x    0   (16s)
+F.D            30           0       11       999470         1466452  1.47x    0   (0s)
+A.D            58           9       86       476537         1293136  2.71x    0   (0s)
+
+21054 blocks, 204,680,311 packed -> 485,931,846 unpacked (2.37x), 5 disagreements
+methods: 0=969  1=5805  3=14280
+
+# negative control: the same sweep with the dictionary wrong
+correct preload                    707 blocks    658 decode to a structure the console knows
+empty ring                         707 blocks    113 decode to a structure the console knows
+preload without the 0xFF half      707 blocks    658 decode to a structure the console knows
+correct preload, cursor at 0       707 blocks    566 decode to a structure the console knows

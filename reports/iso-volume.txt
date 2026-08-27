@@ -1,0 +1,75 @@
+image           Tales of Eternia (Japan) (Disc 1) (Track 1).bin
+raw sectors     282333
+descriptors     [(16, 1, 'CD001'), (17, 255, 'CD001')]
+system id       'PLAYSTATION'
+volume id       'TALESOFETERNIA'
+volume blocks   295991 (606,189,568 bytes of Form-1 data)
+block size      2048
+path table      70 bytes, L at LBA 18, M at LBA 20
+volume set      ''
+publisher       'NAMCO LIMITED'
+preparer        'NAMCO LIMITED'
+application     'PLAYSTATION'
+copyright file  ''
+abstract file   ''
+created         '0000102916000000\x00'
+modified        '0000000000000000\x00'
+expires         '0000000000000000\x00'
+effective       '0000000000000000\x00'
+XA signature    b'CD-XA001'
+root            LBA 22 size 2048
+      282483    27,664,384  2000-06-14 12:54:40 GMT+9  3.DA;1   attr=4555[CDDA] owner=0:0
+DIR       23                1994-06-06 22:45:00 GMT+9  DAT
+          24           912  2000-10-02 19:07:48 GMT+9  DAT/AS.BIN;1   attr=0D55[FORM1] owner=0:0
+          25         5,160  2000-10-02 19:11:48 GMT+9  DAT/B.B;1   attr=0D55[FORM1] owner=0:0
+          28    24,734,468  2000-10-02 19:12:00 GMT+9  DAT/B.D;1   attr=0D55[FORM1] owner=0:0
+       12106         4,208  2000-10-02 19:07:48 GMT+9  DAT/D.BIN;1   attr=0D55[FORM1] owner=0:0
+       12109        10,316  2000-10-02 19:07:48 GMT+9  DAT/EP.BIN;1   attr=0D55[FORM1] owner=0:0
+       12115        16,440  2000-10-02 19:07:48 GMT+9  DAT/FC.BIN;1   attr=0D55[FORM1] owner=0:0
+       12124         4,208  2000-10-02 19:07:48 GMT+9  DAT/I.BIN;1   attr=0D55[FORM1] owner=0:0
+       12127         4,736  2000-10-02 19:07:48 GMT+9  DAT/IB.BIN;1   attr=0D55[FORM1] owner=0:0
+       12130         5,136  2000-10-02 19:07:48 GMT+9  DAT/IN.BIN;1   attr=0D55[FORM1] owner=0:0
+       12133   178,847,780  2000-10-02 19:05:34 GMT+9  DAT/M.D;1   attr=0D55[FORM1] owner=0:0
+       99462         5,596  2000-10-02 19:07:48 GMT+9  DAT/MB.BIN;1   attr=0D55[FORM1] owner=0:0
+       99465       132,992  2000-10-02 19:07:48 GMT+9  DAT/N.BIN;1   attr=0D55[FORM1] owner=0:0
+       99530        10,360  2000-10-02 19:07:48 GMT+9  DAT/SM.BIN;1   attr=0D55[FORM1] owner=0:0
+       99536        16,452  2000-10-02 19:07:48 GMT+9  DAT/ST.BIN;1   attr=0D55[FORM1] owner=0:0
+       99545         5,800  2000-10-02 19:07:48 GMT+9  DAT/WM.BIN;1   attr=0D55[FORM1] owner=0:0
+DIR    99548                1994-06-06 22:48:24 GMT+9  FIELD
+       99549        20,428  2000-10-02 19:07:46 GMT+9  FIELD/BASE.BIN;1   attr=0D55[FORM1] owner=0:0
+       99559        18,352  2000-10-02 19:07:46 GMT+9  FIELD/CAVE.BIN;1   attr=0D55[FORM1] owner=0:0
+       99568       128,228  2000-10-02 19:07:46 GMT+9  FIELD/CELE.BIN;1   attr=0D55[FORM1] owner=0:0
+       99631        37,500  2000-10-02 19:07:46 GMT+9  FIELD/EV03.BIN;1   attr=0D55[FORM1] owner=0:0
+       99650        79,288  2000-10-02 19:07:46 GMT+9  FIELD/EV05.BIN;1   attr=0D55[FORM1] owner=0:0
+       99689        70,112  2000-10-02 19:07:46 GMT+9  FIELD/EV10.BIN;1   attr=0D55[FORM1] owner=0:0
+       99724        70,896  2000-10-02 19:07:46 GMT+9  FIELD/EV16.BIN;1   attr=0D55[FORM1] owner=0:0
+       99759        70,156  2000-10-02 19:07:46 GMT+9  FIELD/EV18.BIN;1   attr=0D55[FORM1] owner=0:0
+       99794    27,586,560  2000-09-29 19:57:22 GMT+9  FIELD/F.D;1   attr=0D55[FORM1] owner=0:0
+      113264       137,508  2000-10-02 19:07:46 GMT+9  FIELD/INFE.BIN;1   attr=0D55[FORM1] owner=0:0
+      113332        75,704  2000-10-02 19:07:46 GMT+9  FIELD/ORVS.BIN;1   attr=0D55[FORM1] owner=0:0
+      113369        98,268  2000-10-02 19:07:48 GMT+9  FIELD/RACE.BIN;1   attr=0D55[FORM1] owner=0:0
+      113417        43,124  2000-10-02 19:07:46 GMT+9  FIELD/SEAC.BIN;1   attr=0D55[FORM1] owner=0:0
+      113439        47,304  2000-10-02 19:07:46 GMT+9  FIELD/SEAI.BIN;1   attr=0D55[FORM1] owner=0:0
+DIR   113463                1994-06-06 22:42:42 GMT+9  MOVIE
+      113464    55,930,880  2000-08-30 18:54:38 GMT+9  MOVIE/01.STR;1   attr=2555[INTERLEAVED] owner=0:0
+      140774     6,258,688  2000-05-12 16:41:54 GMT+9  MOVIE/02.STR;1   attr=2555[INTERLEAVED] owner=0:0
+      143830    11,685,888  2000-05-12 16:44:34 GMT+9  MOVIE/03.STR;1   attr=2555[INTERLEAVED] owner=0:0
+      149536    40,452,096  2000-09-02 20:53:30 GMT+9  MOVIE/OP.STR;1   attr=2555[INTERLEAVED] owner=0:0
+DIR   169288                1994-06-06 22:42:32 GMT+9  SG
+      169289    12,595,820  2000-10-02 18:03:28 GMT+9  SG/A.D;1   attr=0D55[FORM1] owner=0:0
+      175440        96,728  2000-10-02 19:07:48 GMT+9  SG/CRB.BIN;1   attr=0D55[FORM1] owner=0:0
+      175488        52,996  2000-10-02 19:07:48 GMT+9  SG/DANCE.BIN;1   attr=0D55[FORM1] owner=0:0
+      175514        78,760  2000-10-02 19:07:48 GMT+9  SG/RAFTING.BIN;1   attr=0D55[FORM1] owner=0:0
+      175553        95,096  2000-10-02 19:07:48 GMT+9  SG/SEA_WAR.BIN;1   attr=0D55[FORM1] owner=0:0
+      175600        18,242  2000-10-02 19:07:48 GMT+9  SG/SUSI.BIN;1   attr=0D55[FORM1] owner=0:0
+      175609        79,360  2000-10-02 19:07:48 GMT+9  SG/TRAIN_1.BIN;1   attr=0D55[FORM1] owner=0:0
+      175648        67,616  2000-10-02 19:07:48 GMT+9  SG/TRAIN_2.BIN;1   attr=0D55[FORM1] owner=0:0
+      175682        63,062  2000-10-02 19:07:48 GMT+9  SG/WIS.BIN;1   attr=0D55[FORM1] owner=0:0
+      281794       794,624  2000-10-02 19:12:04 GMT+9  SLPS_030.50;1   attr=0D55[FORM1] owner=0:0
+      282182            68  2000-08-03 18:12:46 GMT+9  SYSTEM.CNF;1   attr=0D55[FORM1] owner=0:0
+DIR   175713                1994-06-06 22:48:50 GMT+9  XA
+      175714    63,373,312  2000-10-02 15:12:02 GMT+9  XA/E.XA;1   attr=2555[INTERLEAVED] owner=0:0
+      206658    99,385,344  2000-10-02 15:36:28 GMT+9  XA/T.XA;1   attr=2555[INTERLEAVED] owner=0:0
+      255186    54,493,184  2000-03-01 12:02:06 GMT+9  XA/V.XA;1   attr=2555[INTERLEAVED] owner=0:0
+
+48 files, 605,474,140 bytes

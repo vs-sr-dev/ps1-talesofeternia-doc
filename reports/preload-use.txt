@@ -1,0 +1,9 @@
+20085 compressed blocks, 20085 of them (100.0%) read the preloaded dictionary at least once
+1,039,128 preload byte reads in total
+
+region                               range                  reads    share  distinct addresses used
+(i, 0x00) pairs                      0x0000-0x07FF      204,808   19.71%  1297 of 2048
+(i, 0xFF) pairs                      0x0800-0x0EFF       76,819    7.39%  704 of 1792
+zeroed tail, below the cursor        0x0F00-0x0FFF      757,501   72.90%  36 of 256
+
+reads at or above the block's own write cursor, which the decoder never initialises: 0

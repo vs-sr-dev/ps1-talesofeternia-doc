@@ -1,0 +1,56 @@
+-- filler sectors in the XA voice files --
+  E.XA     5896 of  30944 sectors (19.1%), 12,075,008 bytes
+  T.XA    14986 of  48528 sectors (30.9%), 30,691,328 bytes
+  V.XA     9891 of  26608 sectors (37.2%), 20,256,768 bytes
+  30,773 filler sectors overall, 63,023,104 bytes
+
+-- path-like strings recovered from them --
+    6869 x  mp\chat.wav\skit.xa\09.xa
+    2182 x  mp\chat.wav\skit.xa\0e.xa
+    1900 x  mp\voice.xa\vb.xa
+    1706 x  mp\voice.xa\v0.xa
+    1064 x  mp\chat.wav\skit.xa\0a.xa
+     986 x  mp\scenew.xa\0d.xa
+     897 x  mp\chat.wav\skit.xa\07.xa
+     711 x  mp\scenew.xa\08.xa
+     661 x  mp\scenew.xa\03.xa
+     541 x  mp\voice.xa\v5.xa
+     462 x  mp\voice.xa\v1.xa
+     415 x  mp\scenew.xa\09.xa
+     311 x  mp\voice.xa\v8.xa
+     198 x  mp\voice.xa\vc.xa
+     196 x  mp\chat.wav\skit.xa\01.xa
+     176 x  mp\scenew.xa\05.xa
+      80 x  mp\voice.xa\v2.xa
+      70 x  mp\chat.wav\skit.xa\06.xa
+      54 x  mp\scenew.xa\04.xa
+      33 x  mp\chat.wav\skit.xa\0b.xa
+      15 x  mp\voice.xa\v4.xa
+
+-- and the same strings, per file --
+   each file carries only the paths of its own source material,
+   and the hexadecimal numbering matches the interleave channels.
+  == E.XA ==
+       986 x  mp\scenew.xa\0d.xa
+       711 x  mp\scenew.xa\08.xa
+       661 x  mp\scenew.xa\03.xa
+       415 x  mp\scenew.xa\09.xa
+       176 x  mp\scenew.xa\05.xa
+        54 x  mp\scenew.xa\04.xa
+  == T.XA ==
+      6869 x  mp\chat.wav\skit.xa\09.xa
+      2182 x  mp\chat.wav\skit.xa\0e.xa
+      1064 x  mp\chat.wav\skit.xa\0a.xa
+       897 x  mp\chat.wav\skit.xa\07.xa
+       196 x  mp\chat.wav\skit.xa\01.xa
+        70 x  mp\chat.wav\skit.xa\06.xa
+        33 x  mp\chat.wav\skit.xa\0b.xa
+  == V.XA ==
+      1900 x  mp\voice.xa\vb.xa
+      1706 x  mp\voice.xa\v0.xa
+       541 x  mp\voice.xa\v5.xa
+       462 x  mp\voice.xa\v1.xa
+       311 x  mp\voice.xa\v8.xa
+       198 x  mp\voice.xa\vc.xa
+        80 x  mp\voice.xa\v2.xa
+        15 x  mp\voice.xa\v4.xa

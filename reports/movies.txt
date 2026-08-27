@@ -1,0 +1,32 @@
+===== OP.STR  LBA 149536  19752 sectors =====
+  video sectors  17282 in 1975 frames
+  audio sectors  2469
+  other          1
+  304x160  chunk type 0x8001  bs magic 0x3800  bs version 3   on 17282 sectors
+  frame numbers  1 .. 1975, 1975 distinct, 0 incomplete
+  bitstream      676 .. 18140 bytes, mean 12680
+
+===== 01.STR  LBA 113464  27310 sectors =====
+  video sectors  23897 in 2728 frames
+  audio sectors  3410
+  other          3
+  304x160  chunk type 0x8001  bs magic 0x3800  bs version 3   on 23897 sectors
+  frame numbers  1 .. 2728, 2728 distinct, 0 incomplete
+  bitstream      676 .. 19084 bytes, mean 13076
+
+===== 02.STR  LBA 140774  3056 sectors =====
+  video sectors  2672 in 305 frames
+  audio sectors  382
+  other          2
+  304x224  chunk type 0x8001  bs magic 0x3800  bs version 3   on 2672 sectors
+  frame numbers  1 .. 305, 305 distinct, 0 incomplete
+  bitstream      944 .. 18108 bytes, mean 10563
+
+===== 03.STR  LBA 143830  5706 sectors =====
+  video sectors  4993 in 570 frames
+  audio sectors  713
+  other          0
+  304x224  chunk type 0x8001  bs magic 0x3800  bs version 3   on 4993 sectors
+  frame numbers  1 .. 570, 570 distinct, 0 incomplete
+  bitstream      944 .. 18144 bytes, mean 13495
+

@@ -1,0 +1,55 @@
+-- kana / Latin, base 0x80099698 : 13 intervals, 418 glyphs --
+  0x8140 (　)  index     0    63 characters
+  0x8180 (÷)  index    63    45 characters
+  0x81B8 (∈)  index   108     8 characters
+  0x81C8 (∧)  index   116     7 characters
+  0x81DA (∠)  index   123    15 characters
+  0x81F0 (Å)  index   138     8 characters
+  0x81FC (◯)  index   146     1 characters
+  0x824F (０)  index   147    10 characters
+  0x8260 (Ａ)  index   157    26 characters
+  0x8281 (ａ)  index   183    26 characters
+  0x829F (ぁ)  index   209    83 characters
+  0x8340 (ァ)  index   292    63 characters
+  0x8380 (ム)  index   355    63 characters
+
+-- kanji, base 0x8009B338 : 32 intervals, 3008 glyphs --
+  0x889F (亜)  index     0    94 characters
+  0x8940 (院)  index    94    94 characters
+  0x899F (押)  index   188    94 characters
+  0x8A40 (魁)  index   282    94 characters
+  0x8A9F (粥)  index   376    94 characters
+  0x8B40 (機)  index   470    94 characters
+  0x8B9F (供)  index   564    94 characters
+  0x8C40 (掘)  index   658    94 characters
+  0x8C9F (検)  index   752    94 characters
+  0x8D40 (后)  index   846    94 characters
+  0x8D9F (此)  index   940    94 characters
+  0x8E40 (察)  index  1034    94 characters
+  0x8E9F (次)  index  1128    94 characters
+  0x8F40 (宗)  index  1222    94 characters
+  0x8F9F (勝)  index  1316    94 characters
+  0x9040 (拭)  index  1410    94 characters
+  0x909F (澄)  index  1504    94 characters
+  0x9140 (繊)  index  1598    94 characters
+  0x919F (臓)  index  1692    94 characters
+  0x9240 (叩)  index  1786    94 characters
+  0x929F (帖)  index  1880    94 characters
+  0x9340 (邸)  index  1974    94 characters
+  0x939F (董)  index  2068    94 characters
+  0x9440 (如)  index  2162    94 characters
+  0x949F (函)  index  2256    94 characters
+  0x9540 (鼻)  index  2350    94 characters
+  0x959F (福)  index  2444    94 characters
+  0x9640 (法)  index  2538    94 characters
+  0x969F (漫)  index  2632    94 characters
+  0x9740 (諭)  index  2726    94 characters
+  0x979F (痢)  index  2820    94 characters
+  0x9840 (蓮)  index  2914    94 characters
+
+kana / Latin 0x80099698    418 glyphs  6,688 bytes  1 blank  32 flagged
+   advances: 2 px x6, 3 px x8, 4 px x16, 5 px x29, 6 px x45, 7 px x34, 8 px x34, 9 px x56, 10 px x66, 11 px x124
+kanji        0x8009B338   3008 glyphs  48,128 bytes  0 blank  494 flagged
+   advances: 0 px x12, 2 px x1, 8 px x5, 9 px x4, 10 px x45, 11 px x2924, 19 px x2, 24 px x1, 33 px x2, 34 px x3, 36 px x1, 39 px x1, 40 px x3, 56 px x1, 82 px x1, 96 px x1, 98 px x1
+
+font total: 3426 glyphs, 54,816 bytes, 0x80099698 .. 0x800A6F38

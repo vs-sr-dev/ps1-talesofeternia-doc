@@ -1,0 +1,59 @@
+track      Tales of Eternia (Japan) (Disc 1) (Track 1).bin
+raw size   664,047,216 bytes, 282333 sectors
+
+-- per file, in disc order --
+file                lba  sectors        bytes  submodes
+--                   16        8               (directory records / gap)
+AS.BIN               24        1          912  89 EOF|DATA|EOR x1
+B.B                  25        3        5,160  08 DATA x2, 89 EOF|DATA|EOR x1
+B.D                  28    12078   24,734,468  08 DATA x12077, 89 EOF|DATA|EOR x1
+D.BIN             12106        3        4,208  08 DATA x2, 89 EOF|DATA|EOR x1
+EP.BIN            12109        6       10,316  08 DATA x5, 89 EOF|DATA|EOR x1
+FC.BIN            12115        9       16,440  08 DATA x8, 89 EOF|DATA|EOR x1
+I.BIN             12124        3        4,208  08 DATA x2, 89 EOF|DATA|EOR x1
+IB.BIN            12127        3        4,736  08 DATA x2, 89 EOF|DATA|EOR x1
+IN.BIN            12130        3        5,136  08 DATA x2, 89 EOF|DATA|EOR x1
+M.D               12133    87329  178,847,780  08 DATA x87328, 89 EOF|DATA|EOR x1
+MB.BIN            99462        3        5,596  08 DATA x2, 89 EOF|DATA|EOR x1
+N.BIN             99465       65      132,992  08 DATA x64, 89 EOF|DATA|EOR x1
+SM.BIN            99530        6       10,360  08 DATA x5, 89 EOF|DATA|EOR x1
+ST.BIN            99536        9       16,452  08 DATA x8, 89 EOF|DATA|EOR x1
+WM.BIN            99545        3        5,800  08 DATA x2, 89 EOF|DATA|EOR x1
+--                99548        1               (directory records / gap)
+BASE.BIN          99549       10       20,428  08 DATA x9, 89 EOF|DATA|EOR x1
+CAVE.BIN          99559        9       18,352  08 DATA x8, 89 EOF|DATA|EOR x1
+CELE.BIN          99568       63      128,228  08 DATA x62, 89 EOF|DATA|EOR x1
+EV03.BIN          99631       19       37,500  08 DATA x18, 89 EOF|DATA|EOR x1
+EV05.BIN          99650       39       79,288  08 DATA x38, 89 EOF|DATA|EOR x1
+EV10.BIN          99689       35       70,112  08 DATA x34, 89 EOF|DATA|EOR x1
+EV16.BIN          99724       35       70,896  08 DATA x34, 89 EOF|DATA|EOR x1
+EV18.BIN          99759       35       70,156  08 DATA x34, 89 EOF|DATA|EOR x1
+F.D               99794    13470   27,586,560  08 DATA x13469, 89 EOF|DATA|EOR x1
+INFE.BIN         113264       68      137,508  08 DATA x67, 89 EOF|DATA|EOR x1
+ORVS.BIN         113332       37       75,704  08 DATA x36, 89 EOF|DATA|EOR x1
+RACE.BIN         113369       48       98,268  08 DATA x47, 89 EOF|DATA|EOR x1
+SEAC.BIN         113417       22       43,124  08 DATA x21, 89 EOF|DATA|EOR x1
+SEAI.BIN         113439       24       47,304  08 DATA x23, 89 EOF|DATA|EOR x1
+--               113463        1               (directory records / gap)
+01.STR           113464    27310   55,930,880  48 RT|DATA x23896, 64 RT|FORM2|AUDIO x3410, 00 - x3, C8 EOF|RT|DATA x1
+02.STR           140774     3056    6,258,688  48 RT|DATA x2672, 64 RT|FORM2|AUDIO x381, 00 - x2, E4 EOF|RT|FORM2|AUDIO x1
+03.STR           143830     5706   11,685,888  48 RT|DATA x4992, 64 RT|FORM2|AUDIO x713, C8 EOF|RT|DATA x1
+OP.STR           149536    19752   40,452,096  48 RT|DATA x17282, 64 RT|FORM2|AUDIO x2468, 00 - x1, E4 EOF|RT|FORM2|AUDIO x1
+--               169288        1               (directory records / gap)
+A.D              169289     6151   12,595,820  08 DATA x6150, 89 EOF|DATA|EOR x1
+CRB.BIN          175440       48       96,728  08 DATA x47, 89 EOF|DATA|EOR x1
+DANCE.BIN        175488       26       52,996  08 DATA x25, 89 EOF|DATA|EOR x1
+RAFTING.BIN      175514       39       78,760  08 DATA x38, 89 EOF|DATA|EOR x1
+SEA_WAR.BIN      175553       47       95,096  08 DATA x46, 89 EOF|DATA|EOR x1
+SUSI.BIN         175600        9       18,242  08 DATA x8, 89 EOF|DATA|EOR x1
+TRAIN_1.BIN      175609       39       79,360  08 DATA x38, 89 EOF|DATA|EOR x1
+TRAIN_2.BIN      175648       34       67,616  08 DATA x33, 89 EOF|DATA|EOR x1
+WIS.BIN          175682       31       63,062  08 DATA x30, 89 EOF|DATA|EOR x1
+--               175713        1               (directory records / gap)
+E.XA             175714    30944   63,373,312  64 RT|FORM2|AUDIO x25031, 00 - x5896, E4 EOF|RT|FORM2|AUDIO x16, 80 EOF x1
+T.XA             206658    48528   99,385,344  64 RT|FORM2|AUDIO x33525, 00 - x14986, E4 EOF|RT|FORM2|AUDIO x16, 80 EOF x1
+V.XA             255186    26608   54,493,184  64 RT|FORM2|AUDIO x16700, 00 - x9891, E4 EOF|RT|FORM2|AUDIO x16, 80 EOF x1
+SLPS_030.50      281794      388      794,624  08 DATA x387, 89 EOF|DATA|EOR x1
+SYSTEM.CNF       282182        1           68  89 EOF|DATA|EOR x1
+3.DA             282483        -   27,664,384  extent lies beyond the end of the track
+--               282183      150               (post-gap before the audio track)

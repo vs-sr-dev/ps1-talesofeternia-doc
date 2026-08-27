@@ -1,0 +1,151 @@
+# 111 SEQ in A.D
+#   offset       va   resolution     tempo   metre    length
+  0x400B4C                 48 ticks    638297    1/8       3448
+  0x4018C4                 48 ticks   1000000    4/4        534
+  0x401ADA                 48 ticks   1000000    4/4          ?
+  0x401D0E                 48 ticks    600000    1/8        642
+  0x401F90                 48 ticks    555555    1/8       7714
+  0x403DB2                 48 ticks    638297    1/8      10004
+  0x4064C6                 48 ticks    517241    1/8      14951
+  0x409F2D                 48 ticks    461538    1/8      11847
+  0x40CD74                 48 ticks    681818    1/8       8372
+  0x40EE28                 48 ticks    750000    1/8       4232
+  0x40FEB0                 48 ticks    833333    1/8       3584
+  0x410CB0                 48 ticks    750000    1/8      16033
+  0x414B51                 48 ticks    555555    1/8       5512
+  0x4160D9                 48 ticks    375000    1/8      14579
+  0x4199CC                 48 ticks    697674    1/8       1347
+  0x419F0F                 48 ticks    697674    1/8       9002
+  0x41C239                 48 ticks    967741    1/8       3874
+  0x41D15B                 48 ticks    681818    1/8       1425
+  0x41D6EC                 48 ticks    504201    1/8       6934
+  0x41F202                 48 ticks    612244    1/8       6356
+  0x420AD6                 48 ticks    697674    1/8      17179
+  0x424DF1                 48 ticks    508474    1/8      12088
+  0x427D29                 48 ticks    638297    1/8       1671
+  0x4283B0                 48 ticks    566037    1/8       7520
+  0x42A110                 48 ticks    500000    1/8      24827
+  0x43020B                 48 ticks    500000    1/8      11583
+  0x432F4A                 48 ticks    857142    1/8       2403
+  0x4338AD                 48 ticks   1176470    1/8       4998
+  0x434C33                 48 ticks    810810    1/8       5365
+  0x436128                 48 ticks    697674    1/8       1444
+  0x4366CC                 48 ticks    394736    1/8      11886
+  0x43953A                 48 ticks    500000    1/8       2602
+  0x439F64                 48 ticks    750000    1/8       2811
+  0x43AA5F                 48 ticks    500000    1/8      12551
+  0x43DB66                 48 ticks   1052631    1/8       1725
+  0x43E223                 48 ticks    588235    1/4      13582
+  0x441731                 48 ticks    697674    1/8       9820
+  0x443D8D                 48 ticks    600000    1/8      16735
+  0x447EEC                 48 ticks    419580    1/8      14902
+  0x44B922                 48 ticks    500000    1/8      10678
+  0x44E2D8                 48 ticks    491803    1/8      19826
+  0x45304A                 48 ticks    937500    1/8      10123
+  0x4557D5                 48 ticks    833333    1/8       5800
+  0x456E7D                 48 ticks    545454    1/8       9921
+  0x45953E                 48 ticks    576923    1/8      17911
+  0x45DB35                 48 ticks    500000    1/8      20108
+  0x4629C1                 48 ticks    857142    1/8       4692
+  0x463C15                 48 ticks    526315    1/8       4374
+  0x464D2B                 48 ticks    625000    1/8       9894
+  0x4673D1                 48 ticks    441176    1/8       9544
+  0x469919                 48 ticks   1111111    1/8       5037
+  0x46ACC6                 48 ticks    576923    1/8       3616
+  0x46BAE6                 48 ticks    697674    1/8       4586
+  0x46CCD0                 48 ticks    857142    1/8       1690
+  0x46D36A                 48 ticks    500000    1/8      17642
+  0x471854                 48 ticks    461538    1/8      17857
+  0x475E15                 48 ticks    400000    1/8      12164
+  0x478D99                 48 ticks    500000    1/8      16041
+  0x47CC42                 48 ticks    500000    1/8       5651
+  0x47E255                 48 ticks    937500    1/8       6654
+  0x47FC53                 48 ticks    535714    1/8       1653
+  0x4802C8                 48 ticks    631578    1/8       9498
+  0x4827E2                 48 ticks    652173    1/8       2190
+  0x483070                 48 ticks    555555    1/8       6019
+  0x4847F3                 48 ticks    625000    1/8       3872
+  0x485713                 48 ticks    500000    1/8      10504
+  0x48801B                 48 ticks    500000    1/8      11380
+  0x48AC8F                 48 ticks    394736    1/8      35342
+  0x49369D                 48 ticks   1034482    1/8       3554
+  0x49447F                 48 ticks    555555    1/8      10254
+  0x496C8D                 48 ticks    625000    1/8       7731
+  0x498AC0                 48 ticks    545454    1/8      10221
+  0x49B2AD                 48 ticks    441176    1/8      23829
+  0x4A0FC2                 48 ticks    483870    1/8      14952
+  0x4A4A2A                 48 ticks    967741    1/8       1802
+  0x4A5134                 48 ticks    483870    1/8      13444
+  0x4A85B8                 48 ticks    882352    1/8       2255
+  0x4A8E87                 48 ticks    545454    1/8       8970
+  0x4AB191                 48 ticks    500000    1/8       8750
+  0x4AD3BF                 48 ticks    666666    1/8       8904
+  0x4AF687                 48 ticks    625000    1/8       1399
+  0x4AFBFE                 48 ticks    666666    1/8        496
+  0x4AFDEE                 48 ticks    714285    1/8       1936
+  0x4B057E                 48 ticks    652173    1/8        141
+  0x4B060B                 48 ticks    389610    1/8       2979
+  0x4B11AE                 48 ticks    400000    1/8       3436
+  0x4B1F1A                 48 ticks    400000    1/8       3417
+  0x4B2C73                 48 ticks    400000    1/8       4296
+  0x4B3D3B                 48 ticks   1176470    1/8        466
+  0x4B3F0D                 48 ticks    500000    1/8       2624
+  0x4B494D                 48 ticks    937500    1/8       1269
+  0x4B4E42                 48 ticks    833333    1/8       4633
+  0x4B605B                 48 ticks    472440    1/8      19823
+  0x4BADCA                 48 ticks    697674    1/8       4533
+  0x4BBF7F                 48 ticks    500000    1/8       9344
+  0x4BE3FF                 48 ticks    400000    1/8      26172
+  0x4C4A3B                 48 ticks    447761    1/8      24892
+  0x4CAB77                 48 ticks    674157    1/8       7963
+  0x4CCA92                 48 ticks    461538    1/8      27436
+  0x4D35BE                 48 ticks    416666    1/8      47187
+  0x4DEE11                 48 ticks    500000    1/8      24059
+  0x4E4C0C                 48 ticks    500000    1/8      28373
+  0x4EBAE1                 48 ticks    500000    1/8      10051
+  0x4EE224                480 ticks    500000    4/4        808
+  0x4EE54C                 48 ticks    500000    1/8      18395
+  0x4F2D27                480 ticks    357142    4/4        190
+  0x4F2DE5                480 ticks    357142    4/4        207
+  0x4F2EB4                480 ticks    714285    4/4       6852
+  0x4F4978                 48 ticks    389610    1/8      11231
+  0x4F7557                 48 ticks    535714    1/8       3886
+  0x4F8485                 48 ticks    535714    1/8       1653
+
+  110 of 111 parse to an end-of-track marker, 1,015,162 bytes total
+  they occupy 0x400B4C..0x4F8AFA, 1,015,726 bytes
+  resolutions: 48 ticks x107, 480 ticks x4
+
+# 32 VAB in A.D
+  0x004F8AFC  version 32  id 0  size 12,672  4 programs  4 tones  4 waveforms
+  0x004FBC7C  version 32  id 0  size 13,904  4 programs  4 tones  4 waveforms
+  0x004FF2CC  version 32  id 0  size 11,904  4 programs  4 tones  4 waveforms
+  0x0050214C  version 32  id 0  size 13,328  4 programs  4 tones  4 waveforms
+  0x0050555C  version 32  id 0  size 13,056  4 programs  4 tones  4 waveforms
+  0x0050885C  version 32  id 0  size 14,064  4 programs  4 tones  4 waveforms
+  0x0050BF4C  version 32  id 0  size 12,000  4 programs  4 tones  4 waveforms
+  0x0050EE2C  version 32  id 0  size 14,320  4 programs  4 tones  4 waveforms
+  0x0051261C  version 32  id 0  size 18,272  4 programs  4 tones  4 waveforms
+  0x00516D7C  version 32  id 0  size 12,752  4 programs  4 tones  4 waveforms
+  0x00519F4C  version 32  id 0  size 20,304  4 programs  4 tones  4 waveforms
+  0x0051EE9C  version 32  id 0  size 22,176  4 programs  4 tones  4 waveforms
+  0x0052453C  version 32  id 0  size 12,016  4 programs  4 tones  4 waveforms
+  0x0052742C  version 32  id 0  size 21,232  4 programs  4 tones  4 waveforms
+  0x0052C71C  version 32  id 0  size 16,320  4 programs  4 tones  4 waveforms
+  0x005306DC  version 32  id 0  size 18,608  4 programs  4 tones  4 waveforms
+  0x00534F8C  version 32  id 0  size 14,352  4 programs  4 tones  4 waveforms
+  0x0053879C  version 32  id 0  size 11,344  4 programs  4 tones  4 waveforms
+  0x0053B3EC  version 32  id 0  size 14,288  4 programs  4 tones  2 waveforms
+  0x0053EBBC  version 32  id 0  size 16,112  4 programs  4 tones  4 waveforms
+  0x00542AAC  version 32  id 0  size 20,944  4 programs  4 tones  4 waveforms
+  0x00547C7C  version 32  id 0  size 17,552  4 programs  4 tones  4 waveforms
+  0x0054C10C  version 32  id 0  size 13,696  4 programs  4 tones  4 waveforms
+  0x0054F68C  version 32  id 0  size 13,088  4 programs  4 tones  4 waveforms
+  0x005529AC  version 32  id 0  size 12,384  4 programs  4 tones  4 waveforms
+  0x00555A0C  version 32  id 0  size 16,720  4 programs  4 tones  4 waveforms
+  0x00559B5C  version 32  id 0  size 14,192  4 programs  4 tones  4 waveforms
+  0x0055D2CC  version 32  id 0  size 9,872  4 programs  4 tones  4 waveforms
+  0x0055F95C  version 32  id 0  size 14,192  4 programs  4 tones  4 waveforms
+  0x00B3C52C  version 7  id 0  size 280,880  71 programs  73 tones  46 waveforms
+  0x00B80E5C  version 7  id 0  size 279,488  63 programs  78 tones  54 waveforms
+  0x00BC521C  version 7  id 0  size 240,080  82 programs  84 tones  48 waveforms

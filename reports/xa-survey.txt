@@ -1,0 +1,20 @@
+===== XA/E.XA  LBA 175714 =====
+  coding 00  submode 00 -                          5896 sectors   mono 37.8 kHz 4 bit
+  coding 00  submode 64 RT|FORM2|AUDIO            25031 sectors   mono 37.8 kHz 4 bit
+  coding 00  submode 80 EOF                           1 sectors   mono 37.8 kHz 4 bit
+  coding 00  submode E4 EOF|RT|FORM2|AUDIO           16 sectors   mono 37.8 kHz 4 bit
+  16 distinct file/channel pairs
+
+===== XA/T.XA  LBA 206658 =====
+  coding 00  submode 00 -                         14986 sectors   mono 37.8 kHz 4 bit
+  coding 00  submode 64 RT|FORM2|AUDIO            33525 sectors   mono 37.8 kHz 4 bit
+  coding 00  submode 80 EOF                           1 sectors   mono 37.8 kHz 4 bit
+  coding 00  submode E4 EOF|RT|FORM2|AUDIO           16 sectors   mono 37.8 kHz 4 bit
+  16 distinct file/channel pairs
+
+===== XA/V.XA  LBA 255186 =====
+  coding 00  submode 00 -                          9891 sectors   mono 37.8 kHz 4 bit
+  coding 00  submode 64 RT|FORM2|AUDIO            16700 sectors   mono 37.8 kHz 4 bit
+  coding 00  submode 80 EOF                           1 sectors   mono 37.8 kHz 4 bit
+  coding 00  submode E4 EOF|RT|FORM2|AUDIO           16 sectors   mono 37.8 kHz 4 bit
+  16 distinct file/channel pairs

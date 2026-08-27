@@ -1,0 +1,44 @@
+M.D: 14,200 blocks, 4,048 distinct (28.5%)
+   178,729,627 bytes of packed block, 72,074,872 of it distinct -- 106,654,755 bytes (59.7%) are a block that also occurs elsewhere
+   archive is 178,847,780 bytes; duplication accounts for 59.6% of it
+   copies   packed     unpacked     total         first seen at
+   867      15,570     29,920       13,499,190    member 0 /0/7/
+   868      15,446     29,920       13,407,128    member 0 /0/5/
+   875      14,499     29,920       12,686,625    member 0 /0/4/
+   886      13,754     29,920       12,186,044    member 0 /0/1/
+   877      13,689     29,920       12,005,253    member 0 /0/2/
+   868      13,637     29,920       11,836,916    member 0 /0/6/
+   873      13,191     29,920       11,515,743    member 0 /0/3/
+   887      3,802      11,616       3,372,374     member 0 /0/8/
+   118      8,067      14,528       951,906       member 0 /0/14/
+   128      3,005      5,824        384,640       member 2 /0/16/
+   14       19,751     33,312       276,514       member 738 /3/
+   14       19,167     33,312       268,338       member 738 /4/
+
+B.D: 6,757 blocks, 2,309 distinct (34.2%)
+   24,663,290 bytes of packed block, 8,558,864 of it distinct -- 16,104,426 bytes (65.3%) are a block that also occurs elsewhere
+   archive is 24,734,468 bytes; duplication accounts for 65.1% of it
+   copies   packed     unpacked     total         first seen at
+   13       30,862     66,080       401,206       member 224 /0/
+   13       27,167     66,080       353,171       member 226 /0/
+   12       22,311     66,080       267,732       member 225 /0/
+   44       6,053      33,312       266,332       member 262 /7/
+   36       6,386      33,312       229,896       member 647 /4/
+   8        27,747     66,080       221,976       member 246 /0/
+   13       15,825     66,080       205,725       member 891 /1/
+   15       13,324     33,312       199,860       member 731 /4/
+   15       13,291     33,312       199,365       member 345 /4/
+   10       19,802     66,080       198,020       member 1052 /4/
+   7        27,798     66,080       194,586       member 229 /0/
+   36       5,130      33,312       184,680       member 370 /4/
+
+F.D: 11 blocks, 11 distinct (100.0%)
+   999,569 bytes of packed block, 999,569 of it distinct -- 0 bytes (0.0%) are a block that also occurs elsewhere
+   archive is 27,586,560 bytes; duplication accounts for 0.0% of it
+   copies   packed     unpacked     total         first seen at
+
+A.D: 86 blocks, 81 distinct (94.2%)
+   477,311 bytes of packed block, 463,526 of it distinct -- 13,785 bytes (2.9%) are a block that also occurs elsewhere
+   archive is 12,595,820 bytes; duplication accounts for 0.1% of it
+   copies   packed     unpacked     total         first seen at
+

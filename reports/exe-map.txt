@@ -1,0 +1,13 @@
+entry pc0    0x80076630
+gp0          0x00000000
+text va      0x80010000 .. 0x800D1800 (792,576 bytes)
+data va      0x00000000 (0)
+bss va       0x801FFFF0 (0)
+sp           0x00000000 (0)
+region       'Sony Computer Entertainment Inc. for Japan area'
+M.D   exe 0x001174  va 0x80010974    904 entries    903 members  last 0x0AA90024  ascending  archive 178847780  exact
+A.D   exe 0x001F94  va 0x80011794     59 entries     58 members  last 0x00C0326C  ascending  archive 12595820  exact
+F.D   exe 0x0B3160  va 0x800C2960     31 entries     30 members  last 0x01A4F000  ascending  archive 27586560  exact
+B.D*  exe 0x097B60  va 0x800A7360   1290 entries   1289 members  last 0x01796AF0  ascending  archive 24734468  MISMATCH +20
+B.D   disc DAT/B.B           1290 entries   1289 members  last 0x01796B04  archive 24734468  exact
+      the executable's copy differs from B.B in 1289 of 1290 entries, by 0..88 bytes
