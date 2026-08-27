@@ -55,7 +55,8 @@ numbers:
   double-speed rate — while mono 18.9 kHz would be four times too much audio
   for the movie's length. Fixed here, with the reasoning in the docstring.
   This also means *Tales of Destiny*'s XA, whose coding byte is the same
-  `0x01`, is stereo 37.8 kHz rather than mono 18.9 kHz.
+  `0x01`, is stereo 37.8 kHz rather than mono 18.9 kHz; that pipeline has been
+  corrected too.
 
 `tales_block.py` is a verbatim copy of the shared reference decoder and should
 stay that way; changes belong upstream.

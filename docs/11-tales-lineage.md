@@ -114,15 +114,16 @@ second, opposite trade: Eternia gave up stereo to double the number of voices
 that can speak at the same time, which is what a game built around six-person
 skits needs.
 
-> *A note on the earlier figure.* The *Tales of Destiny* pipeline records its
-> XA as "mono 18.9 kHz". That reading came from a coding-byte decoder with its
-> three two-bit fields in the wrong order. The disc settles it arithmetically:
+> *A note on the earlier figure.* The *Tales of Destiny* pipeline used to
+> record its XA as "mono 18.9 kHz", from a coding-byte decoder with its three
+> two-bit fields in the wrong order. The disc settles it arithmetically:
 > Eternia's `OP.STR` carries 2,469 audio sectors for 19,752 total, and at
 > stereo 37.8 kHz that is 131.7 seconds, exactly the length of 19,752 sectors
 > at 150 per second — while mono 18.9 kHz would be four times too much audio.
-> Destiny's XA coding byte is `0x01`, the same value, so it is stereo 37.8 kHz
-> too. `tools/str_probe.py` in this repository has the corrected field order
-> and says so in its docstring.
+> The same test on Destiny's own four event movies gives the same answer to two
+> decimal places, so its XA is stereo 37.8 kHz too. That pipeline has since
+> been corrected, and the corrected reading makes its "matched to double speed"
+> claim exact rather than approximate: 8 × 18.75 = 150.
 
 **How much duplication is acceptable.** Destiny fitted 1,315 maps into 131 MB.
 Eternia fits 903 into 178 MB — and 50.6% of that archive is **eight sprite
